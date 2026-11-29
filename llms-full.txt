@@ -152,6 +152,7 @@ Logging takes one tap from a Home Screen widget. Tag what set off a slip, like s
 There is no account, no email and no feed. NoSnus supports a behavioural plan and is not a medical device. If you want clinical support to stop using nicotine, talk to a doctor, a pharmacist or your national quitline.
 
 - Page: https://cntxtlabs.co/nosnus
+- Website: https://nosnus.app
 - Privacy policy: https://cntxtlabs.co/nosnus/privacy
 - App Store: https://apps.apple.com/us/app/quit-zyn-velo-snus-nosnus/id6791343296
 - Platforms: iPhone, iPad
