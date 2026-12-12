@@ -3,14 +3,14 @@
     <channel>
         <title>Levo</title>
         <item>
-            <title>2026.11.23</title>
-            <pubDate>Thu, 26 Nov 2026 10:36:00 +1300</pubDate>
-            <sparkle:version>2026.11.23</sparkle:version>
-            <sparkle:shortVersionString>2026.11.23</sparkle:shortVersionString>
+            <title>2026.12.12</title>
+            <pubDate>Sat, 12 Dec 2026 14:13:46 +1300</pubDate>
+            <sparkle:version>2026.12.12</sparkle:version>
+            <sparkle:shortVersionString>2026.12.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>Thank you for using Levo!</h3><p>This update brings:</p><ul><li>Routines: Levo cleans what you choose on a schedule, like app caches every week. Set them up in Settings › Routines.</li><li>A smarter, more thorough scan: Levo now recognises more kinds of leftover files across more apps and tools, and shows more detail on each one. It also finds apps you haven’t used for a while.</li><li>Multiple small fixes to improve overall the performance of the app.</li></ul><p>Thank you for your feedback. Help improve Levo by reporting bugs and suggesting ideas from Settings › Send feedback.</p>
+            <description><![CDATA[<h3>Thank you for using Levo!</h3><p>This update brings:</p><ul><li>Lighter on your Mac when files change all the time: Levo now uses less than half the CPU while apps, builds or tests write lots of files, and goes back to idle as soon as they stop.</li><li>Faster start: Levo no longer replays its whole history after a restart or an update, so it’s ready in seconds.</li><li>Multiple small fixes to improve overall the performance of the app.</li></ul><p>Thank you for your feedback. Help improve Levo by reporting bugs and suggesting ideas from Settings › Send feedback.</p>
 ]]></description>
-            <enclosure url="https://github.com/CristianRus4/cntxtlabs-web/releases/download/levo-v2026.11/Levo.dmg" length="31182649" type="application/octet-stream" sparkle:edSignature="IO16KWjj47/ckhe9q2eY+xvLiLcZkhSlzJsWRvf8mUhw5jw0sZ4NHH3UAWgFVZ157Mc6+sZiZM6TcC6uymFKCQ=="/>
+            <enclosure url="https://github.com/CristianRus4/cntxtlabs-web/releases/download/levo-v2026.11/Levo.dmg" length="31673657" type="application/octet-stream" sparkle:edSignature="KwWQuzlYlyF1/vDO9DLDRYtZCBHEwnvbw8vmO5DiQpFK7tw5O1/pTtStCwZYB6Ip3iba5+a1Ptg2LQlyiQl3Bg=="/>
         </item>
     </channel>
 </rss>
