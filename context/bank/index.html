@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<!-- A bank leaves the owner of Context here with a one-time code in the address. The page hands the address to the
+	     app and does nothing else with it: nothing is loaded, stored or sent, which the two policies below enforce. -->
+	<meta name="referrer" content="no-referrer">
+	<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="robots" content="noindex">
+	<title>Return to Context · Cntxt Labs</title>
+	<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+	<style>
+		:root { color-scheme: light dark; --bg: #F7F7F7; --text: #222222; --muted: #6B6B74; --rule: #D6D6D6; }
+		@media (prefers-color-scheme: dark) { :root { --bg: #070707; --text: #F0F0F0; --muted: #7A7A84; --rule: #2A2A2A; } }
+		body { max-width: calc(600px + 3em); margin: 0 auto; padding: 6.5em 1.5em 2em; background: var(--bg); color: var(--text); font: 15px/1.6 ui-sans-serif, system-ui, -apple-system, sans-serif; }
+		h1 { margin: 0 0 1.2em; font-size: 1em; font-weight: 500; }
+		a, button { padding: 0.45em 0; margin-right: 1.5em; border: 0; background: none; color: var(--text); font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
+		@media (hover: hover) { a:hover, button:hover { color: #00B2FF; } }
+		a:focus-visible, button:focus-visible { outline: 1px dotted currentColor; outline-offset: 0.18em; }
+		#address { margin: 2em 0 0; padding-top: 1em; border-top: 1px solid var(--rule); color: var(--muted); overflow-wrap: anywhere; user-select: all; -webkit-user-select: all; }
+		[hidden] { display: none; }
+	</style>
+</head>
+<body>
+	<h1 id="title">Return to Context</h1>
+	<div id="actions" hidden>
+		<a id="open" href="context://banks">Open Context</a>
+		<button id="copy" type="button">Copy address</button>
+	</div>
+	<p id="address" hidden></p>
+	<noscript><p>Copy the address of this page and paste it into Context.</p></noscript>
+	<script>
+		(function () {
+			var get = function (id) { return document.getElementById(id); };
+			var query = new URLSearchParams(location.search);
+			var refused = query.has("error");
+			if (!refused && !query.has("code")) { get("title").textContent = "There is no bank sign-in here"; return; }
+			if (refused) get("title").textContent = "The bank did not connect";
+			var app = "context://banks" + location.search;
+			get("open").href = app;
+			get("address").textContent = location.href;
+			get("actions").hidden = get("address").hidden = false;
+			get("copy").addEventListener("click", function () {
+				var button = this;
+				navigator.clipboard.writeText(location.href).then(function () { button.textContent = "Copied"; }, function () {
+					getSelection().selectAllChildren(get("address"));
+				});
+			});
+			// After the page has shown, so it is there to come back to when the app does not open.
+			addEventListener("load", function () { setTimeout(function () { location.href = app; }, 100); });
+		})();
+	</script>
+</body>
+</html>
