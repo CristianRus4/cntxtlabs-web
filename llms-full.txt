@@ -147,7 +147,7 @@ NoSnus is built for one thing: getting off nicotine pouches. Zyn, Velo and snus,
 
 Each phase of the plan sets two limits, how many pouches a day and how many milligrams, because fewer pouches at a higher strength is the same nicotine. After the first week the plan recalibrates to what you actually logged, and if a phase is too hard the target moves instead of you failing it. A bad day costs that day, not the week.
 
-Logging takes one tap from a Home Screen widget. Tag what set off a slip, like stress, boredom, driving or a meal, and over a few weeks you see which moments cost you most. When a craving peaks, Breathe walks you through it, and the cravings you get past are counted too, along with the money you are no longer spending.
+To log a pouch, touch and hold the app icon and tap Log a pouch. Or log it in the app and tag what set off a slip, like stress, boredom, driving or a meal, and over a few weeks you see which moments cost you most. When a craving peaks, Breathe walks you through it, and the cravings you get past are counted too, along with the money you are no longer spending.
 
 There is no account, no email and no feed. NoSnus supports a behavioural plan and is not a medical device. If you want clinical support to stop using nicotine, talk to a doctor, a pharmacist or your national quitline.
 
@@ -207,7 +207,7 @@ The app runs on your device. There is no account, and no personal data is collec
 
 Bites has its own policy at https://cntxtlabs.co/bites/privacy. There is no account. Meals are saved in Apple Health and goals in your own iCloud. To estimate nutrition, the meal you type or the photo you take is sent to Google Gemini or Groq, or handled on your device with Apple Intelligence, depending on your setting. Nothing else is sent with it and no copy is kept. Purchases go through Apple and RevenueCat. No ads, analytics or tracking.
 
-NoSnus has its own policy at https://cntxtlabs.co/nosnus/privacy. Your plan, logs and settings stay on your phone, with no account, ads, analytics or tracking. Only purchases go through Apple and RevenueCat, which receives a random identifier and your purchase history. Delete everything in the app under Settings, then Your data, or by deleting the app.
+NoSnus has its own policy at https://cntxtlabs.co/nosnus/privacy. Your logs and settings stay on your phone, with no account, no ads and no tracking across other apps or websites. Purchases go through Apple and RevenueCat, which receives random identifiers, your purchase history and, if you came from an App Store ad, a token that says which ad it was. From version 2026.12 the app sends anonymous usage events to Google Analytics for Firebase: which screens and buttons were used and which of four plan types you got, never what you answered or logged. Delete everything in the app under Settings, then Your data, or by deleting the app.
 
 SafePlate is a subscription for kitchen teams and works differently: records are uploaded rather than kept only on the device. The policy above does not describe it. Ask info@cntxtlabs.co for details.
 
